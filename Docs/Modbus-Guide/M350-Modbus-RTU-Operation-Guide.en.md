@@ -10,6 +10,12 @@ Both software versions use the same Modbus RTU settings, master NC instructions,
 >
 > This guide is a reference for configuring and operating M350 Modbus RTU. Example programs and test data are for learning, research, and controlled bench testing only. Do not use them directly on production equipment.
 
+## Related links
+
+- [M350 V1 / V2 firmware downloads](https://foinnccnc.com/pages/m350-resources-firmware)
+- [Modbus Application Protocol Specification V1.1b3](https://www.modbus.org/file/secure/modbusprotocolspecification.pdf)
+- [Modbus Serial Line Protocol and Implementation Guide V1.02](https://www.modbus.org/file/secure/modbusoverserial.pdf)
+
 ## Quick start
 
 1. [Choose the communication mode](#mode).
@@ -2854,9 +2860,3 @@ The request travels from the M350 master to the external slave. The reply travel
 | 04H | `01 04 00 08 00 01 B0 08` | `01 04 02 01 2C B9 7D` |
 | 0FH | `01 0F 00 06 00 0C 02 03 04 E4 E5` | `01 0F 00 06 00 0C B5 CF` |
 | 10H | `01 10 00 05 00 02 04 08 07 0A 09 46 97` | `01 10 00 05 00 02 51 C9` |
-
-## Related links
-
-- [M350 V1 / V2 firmware downloads](https://foinnccnc.com/pages/m350-resources-firmware)
-- [Modbus Application Protocol Specification V1.1b3](https://www.modbus.org/file/secure/modbusprotocolspecification.pdf)
-- [Modbus Serial Line Protocol and Implementation Guide V1.02](https://www.modbus.org/file/secure/modbusoverserial.pdf)
