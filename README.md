@@ -1,5 +1,7 @@
 # M350 CNC System Development Resources (Full Version)
 
+> **FOINNC Official Website / 官方网站** · [foinnccnc.com](https://foinnccnc.com/)
+
 This repository contains the comprehensive development resource package for the **M350** controller, including wiring diagrams, parameter descriptions, G/M code lists, Modbus manuals, and macro development examples.
 
 ---
