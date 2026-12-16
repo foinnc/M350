@@ -1,8 +1,20 @@
-# M350 CNC System Development Resources (Full Version)
+# FOINNC M350 CNC Controller – Manuals, Wiring & Modbus RTU
 
 > **FOINNC Official Website / 官方网站** · [foinnccnc.com](https://foinnccnc.com/)
 
 This repository contains the comprehensive development resource package for the **M350** controller, including wiring diagrams, parameter descriptions, G/M code lists, Modbus manuals, and macro development examples.
+
+---
+
+## Documentation / 常用资料
+
+- [M3xx/M6xx controller manual (PDF)](Docs/M3xx_M6xx%E6%95%B0%E6%8E%A7%E7%B3%BB%E7%BB%9F%E6%89%8B%E5%86%8CV1_1%28%E6%9C%80%E6%96%B0%29.pdf)
+- [MPG handwheel wiring notes (PDF)](Docs/%E6%89%8B%E8%BD%AE%E6%8E%A5%E7%BA%BF%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9/M350%E6%89%8B%E8%BD%AE%E6%8E%A5%E7%BA%BF%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9.pdf)
+- [Parameter reference for Pr62, Pr280 and Pr281 (PDF)](Docs/280_281%E5%8F%B7%E5%8F%82%E6%95%B0%E8%AF%B4%E6%98%8E/Explanation%20of%20M350%20Parameters%20%28Pr62%20Pr280%20Pr281%29.pdf)
+- [G/M code reference (XLSX)](Docs/G_M%E4%BB%A3%E7%A0%81%E5%88%97%E8%A1%A8/G-M-code%20full%20list.xlsx)
+- [M350 Modbus RTU operation guide (English)](Docs/Modbus-Guide/M350-Modbus-RTU-Operation-Guide.en.md)
+- [Macro address table (English, XLSX)](Docs/%E5%AE%8F%E5%88%97%E8%A1%A8/M350%20Macro%20Address%20TableV1_1%28EN%29.xlsx)
+- [Language packs and installation guides](Docs/Language-Guide/README.md)
 
 ---
 
